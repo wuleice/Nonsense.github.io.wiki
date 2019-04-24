@@ -1,4 +1,4 @@
-1，解压文件：
+1，解压文件：\n
 filename.zip的解压:
 unzip filename.zip
 
